@@ -1,0 +1,1 @@
+It's good to know how to create a backup your system so you can make sure you can have a restore point. A restore point is important to have in case any malware, or corruption occurs. It's pretty much just copying your computer to paste in case of emergency.
